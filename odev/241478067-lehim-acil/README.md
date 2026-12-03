@@ -18,10 +18,11 @@ LLM katmanı isteğe bağlıdır: `.env.example` dosyasını `.env` olarak kopya
 `LLM_MODEL` girin (veya `LLM_PROVIDER=ollama`).
 
 ## Demo Video
-- Demo video (72 sn): [demo.mp4](demo.mp4)
-- Video, çalışan uygulamadan kodlama ajanının betiğiyle ekransız Chrome'da otomatik kaydedildi; ses,
-  oynayan kliplerin kendi ses izlerinden aynı zaman damgalarıyla eklendi. Alt yazı şeridi kayıt sırasında
-  eklenmiştir; son bölüm test ve eval komutlarının gerçek çıktısıdır.
+- Demo video (83 sn): [demo.mp4](demo.mp4)
+- Video, çalışan uygulamadan kodlama ajanının betiğiyle ekransız Chrome'da otomatik kaydedildi. Anlatıcı sesi
+  sentetiktir (Microsoft Edge TTS); klip sesleri oynayan kliplerin kendi ses izlerinden eklendi. Açılış kartı,
+  alt yazı şeridi, anlatım sırasındaki duraklatma ve vurgular kayıt betiğine aittir. Sonuç kartındaki sayılar
+  kayıt sırasında çalıştırılan test ve eval komutlarının çıktısından alınmıştır.
 
 ## Mimari
 `guard` (boş / uzun / injection / zarar) → `kural` (ağırlıklı ifade eşleşmesi) → `hafif LLM` (2 sn, opsiyonel)
@@ -50,6 +51,6 @@ Klipler bu proje için üretildi: metinler özgün, seslendirme sentetik (Micros
   2. "Uçtan uca" değeri yalnızca API çağrısını ölçüyor, klip açılışını içermiyordu; ölçüm klip oynamaya
      başladığı ana taşındı.
   3. Altın sette %100 alan kural katmanı holdout'ta %50'de kaldı; sonuç gizlenmeden raporlandı.
-- **Benim rolüm:** alanı seçtim ve ajanı yönlendirdim. Yukarıdaki hataları ajan kendi doğrulamasında
+- **Benim rolüm:** alanı seçtim, ajanı yönlendirdim, ilk demo videoyu beğenmeyip yeniden yaptırdım. Yukarıdaki hataları ajan kendi doğrulamasında
   bulup düzeltti; benim ayrıca yakalayıp düzelttiğim bir kod hatası bu teslimde yoktur.
 - **Bilinen sınır:** altın set %100 görünse de ayrık sette doğruluk belirgin biçimde düşüktür (bkz. rapor).
